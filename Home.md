@@ -1,5 +1,3 @@
-# 💿 Gaplist
-
 Find music that's on streaming services and still missing from music trackers.
 
 Gaplist picks up releases from Deezer and checks them on Redacted, Orpheus, and DIC.
